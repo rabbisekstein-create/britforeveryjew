@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Covenant of Abraham//Judaism Academy//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Shema
+BEGIN:VEVENT
+UID:shema-morning-ru@britforeveryjew.org
+DTSTAMP:20261217T000000Z
+DTSTART:20261218T073000
+DURATION:PT10M
+RRULE:FREQ=DAILY
+SUMMARY:Прочитать Шма ☀️
+DESCRIPTION:Прочитайте первую строку\, «Барух шем» и Веаhавта. Затем нажмите «Я прочитал»: https://britforeveryjew.org/ru/academy/shema.html#tracker
+URL:https://britforeveryjew.org/ru/academy/shema.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Прочитать Шма ☀️
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shema-night-ru@britforeveryjew.org
+DTSTAMP:20261217T000000Z
+DTSTART:20261218T213000
+DURATION:PT10M
+RRULE:FREQ=DAILY
+SUMMARY:Прочитать Шма 🌙
+DESCRIPTION:Прочитайте первую строку\, «Барух шем» и Веаhавта. Затем нажмите «Я прочитал»: https://britforeveryjew.org/ru/academy/shema.html#tracker
+URL:https://britforeveryjew.org/ru/academy/shema.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Прочитать Шма 🌙
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

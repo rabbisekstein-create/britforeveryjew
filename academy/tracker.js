@@ -7,6 +7,15 @@
   var KEY = 'shema-log';
   var box = document.getElementById('tracker');
   if (!box) return;
+  var S = Object.assign({
+    start: 'Start your streak today', day1: '🔥 1 day', days: '🔥 {n} days in a row',
+    with1: '1 day with Shema so far', withn: '{n} days with Shema so far',
+    week: '⭐ <strong>A full week!</strong> If the first paragraph feels natural, you’re ready to add the second and third paragraphs.',
+    min: 'Your daily minimum: the first line, Baruch shem, and the first paragraph (V’ahavta).',
+    m: '☀️ I said the morning Shema', n: '🌙 I said the night Shema', m_done: '✓ Morning Shema said', n_done: '✓ Night Shema said',
+    saving: 'Saving…', cheer: '🎉 Yasher koach! You said Shema #{n}.', cheer_local: '🎉 Yasher koach! Saved on your phone.'
+  }, window.TK_STR || {});
+  function t(k, n) { return S[k].replace('{n}', n); }
 
   function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
   function save(d) { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} }
@@ -29,13 +38,11 @@
   function renderMine() {
     var log = load(), today = log[dayKey(0)] || {}, s = streak(log), days = Object.keys(log).length;
     mBtn.disabled = !!today.m; nBtn.disabled = !!today.n;
-    mBtn.innerHTML = today.m ? '✓ Morning Shema said' : '☀️ I said the morning Shema';
-    nBtn.innerHTML = today.n ? '✓ Night Shema said' : '🌙 I said the night Shema';
-    $('tk-streak').textContent = s ? '🔥 ' + s + (s === 1 ? ' day' : ' days in a row') : 'Start your streak today';
-    $('tk-days').textContent = days ? fmt(days) + (days === 1 ? ' day' : ' days') + ' with Shema so far' : '';
-    $('tk-step').innerHTML = days >= 7
-      ? '⭐ <strong>A full week!</strong> If the first paragraph feels natural, you’re ready to add the second and third paragraphs.'
-      : 'Your daily minimum: the first line, Baruch shem, and the first paragraph (V’ahavta).';
+    mBtn.innerHTML = today.m ? S.m_done : S.m;
+    nBtn.innerHTML = today.n ? S.n_done : S.n;
+    $('tk-streak').textContent = s ? (s === 1 ? S.day1 : t('days', fmt(s))) : S.start;
+    $('tk-days').textContent = days ? (days === 1 ? S.with1 : t('withn', fmt(days))) : '';
+    $('tk-step').innerHTML = days >= 7 ? S.week : S.min;
   }
 
   function renderAll(total) {
@@ -59,9 +66,9 @@
     if (log[k][kind === 'morning' ? 'm' : 'n']) return;
     log[k][kind === 'morning' ? 'm' : 'n'] = 1;
     save(log); renderMine();
-    $('tk-cheer').textContent = 'Saving…';
-    call('?action=add&kind=' + kind).then(function (t) {
-      $('tk-cheer').textContent = t ? '🎉 Yasher koach! You said Shema #' + fmt(t) + '.' : '🎉 Yasher koach! Saved on your phone.';
+    $('tk-cheer').textContent = S.saving;
+    call('?action=add&kind=' + kind).then(function (total) {
+      $('tk-cheer').textContent = total ? t('cheer', fmt(total)) : S.cheer_local;
     });
   }
 

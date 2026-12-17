@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Covenant of Abraham//Judaism Academy//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Shema
+BEGIN:VEVENT
+UID:shema-morning-he@britforeveryjew.org
+DTSTAMP:20261217T000000Z
+DTSTART:20261218T073000
+DURATION:PT10M
+RRULE:FREQ=DAILY
+SUMMARY:קריאת שמע ☀️
+DESCRIPTION:אמרו את השורה הראשונה\, ברוך שם ואת פרשת ואהבת. ואז לחצו אמרתי: https://britforeveryjew.org/he/academy/shema.html#tracker
+URL:https://britforeveryjew.org/he/academy/shema.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:קריאת שמע ☀️
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shema-night-he@britforeveryjew.org
+DTSTAMP:20261217T000000Z
+DTSTART:20261218T213000
+DURATION:PT10M
+RRULE:FREQ=DAILY
+SUMMARY:קריאת שמע 🌙
+DESCRIPTION:אמרו את השורה הראשונה\, ברוך שם ואת פרשת ואהבת. ואז לחצו אמרתי: https://britforeveryjew.org/he/academy/shema.html#tracker
+URL:https://britforeveryjew.org/he/academy/shema.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:קריאת שמע 🌙
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

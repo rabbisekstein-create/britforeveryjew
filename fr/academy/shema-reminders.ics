@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Covenant of Abraham//Judaism Academy//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Shema
+BEGIN:VEVENT
+UID:shema-morning-fr@britforeveryjew.org
+DTSTAMP:20261217T000000Z
+DTSTART:20261218T073000
+DURATION:PT10M
+RRULE:FREQ=DAILY
+SUMMARY:Dire le Chema ☀️
+DESCRIPTION:Dites la première ligne\, Baroukh chem et Veahavta. Puis touchez Je l’ai dit : https://britforeveryjew.org/fr/academy/shema.html#tracker
+URL:https://britforeveryjew.org/fr/academy/shema.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dire le Chema ☀️
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shema-night-fr@britforeveryjew.org
+DTSTAMP:20261217T000000Z
+DTSTART:20261218T213000
+DURATION:PT10M
+RRULE:FREQ=DAILY
+SUMMARY:Dire le Chema 🌙
+DESCRIPTION:Dites la première ligne\, Baroukh chem et Veahavta. Puis touchez Je l’ai dit : https://britforeveryjew.org/fr/academy/shema.html#tracker
+URL:https://britforeveryjew.org/fr/academy/shema.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dire le Chema 🌙
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Covenant of Abraham//Judaism Academy//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Shema
+BEGIN:VEVENT
+UID:shema-morning-es@britforeveryjew.org
+DTSTAMP:20261217T000000Z
+DTSTART:20261218T073000
+DURATION:PT10M
+RRULE:FREQ=DAILY
+SUMMARY:Decir el Shemá ☀️
+DESCRIPTION:Diga la primera línea\, Baruj shem y Veahavtá. Luego toque Lo dije: https://britforeveryjew.org/es/academy/shema.html#tracker
+URL:https://britforeveryjew.org/es/academy/shema.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Decir el Shemá ☀️
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shema-night-es@britforeveryjew.org
+DTSTAMP:20261217T000000Z
+DTSTART:20261218T213000
+DURATION:PT10M
+RRULE:FREQ=DAILY
+SUMMARY:Decir el Shemá 🌙
+DESCRIPTION:Diga la primera línea\, Baruj shem y Veahavtá. Luego toque Lo dije: https://britforeveryjew.org/es/academy/shema.html#tracker
+URL:https://britforeveryjew.org/es/academy/shema.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Decir el Shemá 🌙
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
