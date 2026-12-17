@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Covenant of Abraham//Judaism Academy//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Shema reminders
+BEGIN:VEVENT
+UID:shema-morning@britforeveryjew.org
+DTSTAMP:20261217T000000Z
+DTSTART:20261218T073000
+DURATION:PT10M
+RRULE:FREQ=DAILY
+SUMMARY:Say Shema ☀️
+DESCRIPTION:Morning Shema: the first line\, Baruch shem\, and V'ahavta. Then tap I said it: https://britforeveryjew.org/academy/shema.html#tracker
+URL:https://britforeveryjew.org/academy/shema.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Say Shema ☀️
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shema-night@britforeveryjew.org
+DTSTAMP:20261217T000000Z
+DTSTART:20261218T213000
+DURATION:PT10M
+RRULE:FREQ=DAILY
+SUMMARY:Say Shema 🌙
+DESCRIPTION:Night Shema in bed: the first line\, Baruch shem\, and V'ahavta. Then tap I said it: https://britforeveryjew.org/academy/shema.html#tracker
+URL:https://britforeveryjew.org/academy/shema.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Say Shema 🌙
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
