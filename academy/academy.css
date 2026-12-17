@@ -1,0 +1,93 @@
+/* Judaism Academy lesson styles (on top of ../pages.css) */
+.unit-tag{display:inline-block;font:600 .8rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--star);margin-top:56px}
+.unit-tag + h1{margin-top:10px}
+.he{font-family:"Frank Ruhl Libre","David Libre",serif;direction:rtl;unicode-bidi:isolate}
+
+.verse{background:#fff;border:1px solid var(--line);border-left:4px solid var(--star);border-radius:14px;padding:26px 24px;margin:18px 0 14px;text-align:center;max-width:36em}
+.verse .he{display:block;font-size:clamp(1.7rem,5.5vw,2.4rem);line-height:1.4;color:var(--night);font-weight:700}
+.verse .tr{display:block;font:600 1.1rem/1.4 var(--sans);color:#A47E22;margin:10px 0 4px}
+.verse .en{display:block;color:var(--ink)}
+.verse.quiet{background:#EAF0F7;border-left-color:var(--night)}
+.verse.quiet .he{font-size:clamp(1.35rem,4.5vw,1.8rem)}
+.verse small{display:block;color:var(--muted);font-size:.9rem;margin-bottom:6px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:18px 0 22px}
+.card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--star);border-radius:14px;padding:18px 18px 14px}
+.card:nth-child(2){border-top-color:var(--night)}
+.card h3{margin:0 0 6px;font:600 1.1rem/1.3 var(--sans);color:var(--night)}
+.card p{margin:0 0 6px;font-size:1rem}
+.card ul{margin:0;padding-left:1.1em;font-size:1rem}
+
+.callout{background:var(--night);color:#F4F1E6;border-radius:14px;padding:18px 22px;margin:18px 0 26px;max-width:36em}
+.callout p{margin:0;color:#F4F1E6}
+
+.times{display:grid;gap:12px;margin:14px 0 20px;max-width:36em}
+.time{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.time .ico{font-size:2rem;line-height:1}
+.time b{display:block;color:var(--night);font-size:1.1rem}
+
+.try{background:var(--star);color:var(--night);border-radius:16px;padding:24px 26px;margin:20px 0 10px;max-width:36em}
+.try h2{color:var(--night);margin:0 0 8px}
+.try ol{margin:8px 0 10px;padding-left:1.3em}
+.try li{margin:0 0 6px;font-weight:600}
+.try li::marker{color:var(--night)}
+.try p{margin:0}
+
+.quiz{margin:12px 0 0;max-width:36em}
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 14px}
+.q p{margin:0 0 10px;font-weight:600}
+.q button{display:block;width:100%;text-align:left;font:400 1rem/1.4 var(--sans);background:var(--paper);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:0 0 8px;cursor:pointer;color:var(--ink)}
+.q button:hover{border-color:var(--star)}
+.q button.right{background:#E4F2E4;border-color:#4C9A55}
+.q button.wrong{background:#F8E5E2;border-color:#C2574B}
+.q .why{display:none;margin:6px 0 0;color:var(--muted);font-size:.97rem}
+.q.done .why{display:block}
+.score{font:500 1.25rem/1.4 var(--serif);color:var(--night);min-height:1.4em}
+
+.extra{background:#EFEBDF;border-radius:14px;padding:6px 22px 14px;margin:48px 0 0}
+.extra h2{margin-top:18px}
+.extra ul{max-width:none}
+
+.unit-nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:40px 0 0;font-weight:600}
+.unit-nav a{text-decoration:none}
+.unit-nav span{color:var(--muted);font-weight:400}
+
+/* Academy index */
+.path{list-style:none;padding:0;margin:14px 0 0;max-width:none;counter-reset:u}
+.path li{counter-increment:u;margin:0;border-top:1px solid var(--line)}
+.path li:last-child{border-bottom:1px solid var(--line)}
+.path a,.path .soon{display:grid;grid-template-columns:46px 1fr auto;gap:0 14px;align-items:center;padding:16px 0;text-decoration:none}
+.path a::before,.path .soon::before{content:counter(u);width:40px;height:40px;border-radius:50%;background:var(--night);color:var(--star);display:grid;place-items:center;font:500 1.15rem/1 var(--serif);grid-row:span 2}
+.path .soon::before{background:var(--line);color:var(--muted)}
+.path strong{font:500 1.25rem/1.3 var(--serif);color:var(--night)}
+.path .soon strong{color:var(--muted)}
+.path span{color:var(--muted);font-size:.98rem;grid-column:2}
+.path em{grid-row:1/3;grid-column:3;font-style:normal;font-size:.85rem;color:var(--muted)}
+.path em.ok{color:#3E8A4A;font-weight:600}
+
+.story{background:#FFFDF6;border:1px solid #E8D9AE;border-radius:14px;padding:20px 24px;margin:22px 0 26px;max-width:36em}
+.story .label{display:block;font:600 .78rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#A47E22;margin-bottom:8px}
+.story h3{margin:0 0 8px;font:500 1.35rem/1.3 var(--serif);color:var(--night)}
+.story p{margin:0 0 10px}
+.story p:last-child{margin-bottom:0}
+.story .src{font-size:.9rem;color:var(--muted)}
+
+.zman{background:#fff;border:1px solid var(--line);border-left:4px solid var(--night);border-radius:14px;padding:20px 22px;margin:8px 0 24px;max-width:36em}
+.zman h3{margin:0 0 6px;font:600 1.15rem/1.3 var(--sans);color:var(--night)}
+.zman .row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.zman select,.zman button{font:500 1rem/1.2 var(--sans);padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink)}
+.zman button{background:var(--night);color:#F4F1E6;border-color:var(--night);cursor:pointer}
+.zman dl{display:grid;grid-template-columns:1fr auto;gap:8px 16px;margin:0}
+.zman dt{color:var(--ink)}
+.zman dd{margin:0;font-weight:600;text-align:right;color:var(--night)}
+.zman dt.big,.zman dd.big{font-size:1.15rem;color:#A47E22}
+.zman .small{font-size:.9rem;color:var(--muted);margin:12px 0 0}
+
+.sayalong{background:#fff;border:1px solid var(--line);border-top:4px solid var(--star);border-radius:14px;padding:20px 22px;margin:18px 0 24px;max-width:36em}
+.sayalong h3{margin:0 0 4px;font:600 1.15rem/1.3 var(--sans);color:var(--night)}
+.sayalong .audio{background:#EAF0F7;border-radius:10px;padding:12px 14px;margin:12px 0 16px;font-size:.97rem;color:var(--night)}
+.sayalong .audio audio{width:100%}
+.line{padding:12px 0;border-top:1px solid var(--line)}
+.line .he{display:block;font-size:1.45rem;line-height:1.6;color:var(--night);font-weight:700;text-align:right}
+.line .tr{display:block;font-weight:600;color:#A47E22;margin:2px 0}
+.line .en{display:block;color:var(--muted);font-size:.97rem}
