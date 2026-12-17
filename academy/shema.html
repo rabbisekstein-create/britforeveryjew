@@ -11,6 +11,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../pages.css">
 <link rel="stylesheet" href="academy.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#16233F">
+<link rel="apple-touch-icon" href="icon-192.png">
 <script>window.goatcounter={path:function(){return location.host+location.pathname}}</script>
 <script data-goatcounter="https://brismilah.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -155,6 +158,25 @@
       <p style="margin-top:12px"><strong>Then add the rest:</strong> once the first paragraph feels natural, add the second and third paragraphs, until you say the full Shema.</p>
     </div>
 
+    <section class="tracker" id="tracker">
+      <h2>Shema Million</h2>
+      <p class="sub">Tap after you say it. Together we’re counting toward one million Shemas.</p>
+      <div class="tk-btns">
+        <button type="button" id="tk-morning">☀️ I said the morning Shema</button>
+        <button type="button" id="tk-night">🌙 I said the night Shema</button>
+      </div>
+      <p id="tk-cheer" aria-live="polite"></p>
+      <div class="tk-me"><b id="tk-streak"></b><span id="tk-days"></span></div>
+      <p id="tk-step"></p>
+      <div class="tk-global" id="tk-global" hidden>
+        <div class="num" id="tk-total">0</div>
+        <div class="lbl">Shemas said together · next goal <strong id="tk-goal">1,000</strong></div>
+        <div class="tk-track"><i id="tk-bar"></i></div>
+        <small>The dream: 1,000,000 Shemas. Only the total is counted, never who said it.</small>
+      </div>
+      <p class="tk-home">Tip: add this page to your home screen so it opens like an app. In your browser’s menu, tap “Add to Home screen.”</p>
+    </section>
+
     <h2>Quick quiz</h2>
     <p>Three questions. Tap an answer.</p>
     <div class="quiz" id="quiz">
@@ -206,6 +228,7 @@
   </div>
 </footer>
 
+<script src="tracker.js" defer></script>
 <script>
 (function(){
   var qs=document.querySelectorAll('#quiz .q'), score=document.getElementById('score'), got=0, done=0;

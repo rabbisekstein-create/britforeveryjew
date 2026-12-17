@@ -1,0 +1,13 @@
+{
+  "name": "Shema Million · Judaism Academy",
+  "short_name": "Shema",
+  "start_url": "/academy/shema.html#tracker",
+  "scope": "/academy/",
+  "display": "standalone",
+  "background_color": "#16233F",
+  "theme_color": "#16233F",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

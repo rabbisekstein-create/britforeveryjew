@@ -91,3 +91,23 @@
 .line .he{display:block;font-size:1.45rem;line-height:1.6;color:var(--night);font-weight:700;text-align:right}
 .line .tr{display:block;font-weight:600;color:#A47E22;margin:2px 0}
 .line .en{display:block;color:var(--muted);font-size:.97rem}
+
+/* Shema Million tracker */
+.tracker{background:var(--night);color:#F4F1E6;border-radius:18px;padding:26px 24px;margin:26px 0 10px;max-width:36em;scroll-margin-top:20px}
+.tracker h2{color:#F4F1E6;margin:0 0 4px}
+.tracker .sub{color:#C4CBDA;margin:0 0 16px}
+.tk-btns{display:grid;gap:10px;margin:0 0 14px}
+.tk-btns button{font:600 1.1rem/1.2 var(--sans);padding:16px 18px;border-radius:14px;border:0;background:var(--star);color:var(--night);cursor:pointer;text-align:left}
+.tk-btns button:disabled{background:#2C3E66;color:#AFC3E8;cursor:default}
+.tk-me{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin:0 0 6px}
+.tk-me b{font:500 1.35rem/1.3 var(--serif);color:var(--star)}
+.tk-me span{color:#C4CBDA;font-size:.95rem}
+#tk-cheer{min-height:1.4em;color:#F4F1E6;font-weight:600;margin:4px 0 8px}
+#tk-step{color:#D4D9E4;font-size:.97rem;margin:0 0 18px}
+.tk-global{border-top:1px solid #34466F;padding-top:16px}
+.tk-global .num{font:500 clamp(1.9rem,6vw,2.4rem)/1.1 var(--serif);color:#F4F1E6}
+.tk-global .lbl{color:#C4CBDA;margin:2px 0 10px}
+.tk-track{height:12px;background:#2C3E66;border-radius:99px;overflow:hidden}
+.tk-track i{display:block;height:100%;background:var(--star);border-radius:99px;transition:width .6s}
+.tk-global small{display:block;color:#AEB8CC;margin-top:8px;font-size:.88rem}
+.tk-home{font-size:.88rem;color:#AEB8CC;margin:14px 0 0}
