@@ -111,3 +111,23 @@
 .tk-track i{display:block;height:100%;background:var(--star);border-radius:99px;transition:width .6s}
 .tk-global small{display:block;color:#AEB8CC;margin-top:8px;font-size:.88rem}
 .tk-home{font-size:.88rem;color:#AEB8CC;margin:14px 0 0}
+
+/* Daily Shema side panel */
+.sp-open{position:fixed;right:16px;bottom:16px;z-index:40;background:var(--star);color:var(--night);border:0;border-radius:999px;padding:14px 20px;font:600 1rem/1 var(--sans);box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer}
+.sp{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:#FFFDF6;border-left:1px solid #E8D9AE;z-index:50;transform:translateX(100%);transition:transform .25s;overflow-y:auto;box-shadow:-8px 0 24px rgba(0,0,0,.12)}
+.sp.open{transform:none}
+.sp-head{position:sticky;top:0;background:var(--night);color:#F4F1E6;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sp-head b{font:500 1.2rem/1.2 var(--serif)}
+.sp-head button{background:none;border:1.5px solid #8C98B3;color:#F4F1E6;border-radius:999px;padding:6px 12px;font:600 .9rem/1 var(--sans);cursor:pointer}
+.sp-body{padding:16px 20px 28px}
+.sp-step{font:600 .78rem/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#A47E22;margin:18px 0 6px}
+.sp-step:first-child{margin-top:4px}
+.sp-body .he{display:block;font-size:1.4rem;line-height:1.6;color:var(--night);font-weight:700;text-align:right}
+.sp-body .tr{display:block;font-weight:600;color:#A47E22;font-size:.98rem;margin:2px 0 8px}
+.sp-body .tip{font-size:.92rem;color:var(--muted);margin:0 0 6px}
+.sp-done{display:block;margin-top:22px;background:var(--night);color:#F4F1E6;text-align:center;text-decoration:none;border-radius:12px;padding:14px;font-weight:600}
+@media (min-width:1280px){
+  .sp{transform:none;box-shadow:none}
+  .sp-open,.sp-close{display:none}
+  body.has-sp{padding-right:440px}
+}

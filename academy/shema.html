@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../pages.css">
-<link rel="stylesheet" href="academy.css?v=2">
+<link rel="stylesheet" href="academy.css?v=3">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#16233F">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -38,6 +38,8 @@
 
 <main>
   <div class="wrap">
+
+    <div class="callout" style="background:#FFFDF6;color:var(--ink);border:1px solid #E8D9AE"><p style="color:var(--ink)"><strong>Where to start:</strong> open <strong>📜 My daily Shema</strong> to see everything you’ll say, all in one place. Then read below to understand it, and tap <a href="#tracker">“I said it”</a> when you’re done.</p></div>
 
     <h2>The words</h2>
     <p>The Shema comes from the Torah, in Devarim (Deuteronomy) 6:4:</p>
@@ -228,6 +230,25 @@
   </div>
 </footer>
 
+
+
+<button type="button" class="sp-open" id="sp-open" aria-controls="sp">📜 My daily Shema</button>
+<aside class="sp" id="sp" aria-label="My daily Shema">
+  <div class="sp-head"><b>📜 My daily Shema</b><button type="button" class="sp-close" id="sp-close">Close</button></div>
+  <div class="sp-body">
+    <p class="tip">Everything you say each morning and night, in one place. Say it slowly, start to finish.</p>
+    <div class="sp-step">1 · Cover your eyes with your right hand</div>
+    <span class="he" lang="he">שְׁמַע יִשְׂרָאֵל ה׳ אֱלֹקֵינוּ ה׳ אֶחָד</span>
+    <span class="tr">Shema Yisrael, Ado-nai Elo-heinu, Ado-nai Echad.</span>
+    <div class="sp-step">2 · Quietly</div>
+    <span class="he" lang="he">בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד</span>
+    <span class="tr">Baruch shem kevod malchuto le’olam va’ed.</span>
+    <div class="sp-step">3 · The first paragraph</div>
+    <span class="he" lang="he">וְאָהַבְתָּ אֵת ה׳ אֱלֹקֶיךָ בְּכָל לְבָבְךָ וּבְכָל נַפְשְׁךָ וּבְכָל מְאֹדֶךָ.</span><span class="tr">V’ahavta et Ado-nai Elo-hecha, b’chol levavcha, uv’chol nafshecha, uv’chol me’odecha.</span><span class="he" lang="he">וְהָיוּ הַדְּבָרִים הָאֵלֶּה אֲשֶׁר אָנֹכִי מְצַוְּךָ הַיּוֹם עַל לְבָבֶךָ.</span><span class="tr">V’hayu hadevarim ha’eileh, asher anochi metzavecha hayom, al levavecha.</span><span class="he" lang="he">וְשִׁנַּנְתָּם לְבָנֶיךָ וְדִבַּרְתָּ בָּם בְּשִׁבְתְּךָ בְּבֵיתֶךָ וּבְלֶכְתְּךָ בַדֶּרֶךְ וּבְשָׁכְבְּךָ וּבְקוּמֶךָ.</span><span class="tr">V’shinantam l’vanecha, v’dibarta bam, b’shivt’cha b’veitecha, uv’lecht’cha vaderech, uv’shochb’cha uv’kumecha.</span><span class="he" lang="he">וּקְשַׁרְתָּם לְאוֹת עַל יָדֶךָ וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶיךָ.</span><span class="tr">Ukshartam l’ot al yadecha, v’hayu l’totafot bein einecha.</span><span class="he" lang="he">וּכְתַבְתָּם עַל מְזֻזֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ.</span><span class="tr">Uchtavtam al mezuzot beitecha uvish’arecha.</span>
+    <a class="sp-done" href="#tracker" id="sp-done">✅ Done? Tap “I said it”</a>
+  </div>
+</aside>
+
 <script src="tracker.js?v=2" defer></script>
 <script>
 (function(){
@@ -285,6 +306,16 @@
     navigator.geolocation.getCurrentPosition(function(p){sel.value='';show(p.coords.latitude,p.coords.longitude,null)},function(){document.getElementById('znote').textContent='Location was not shared. Please choose a city instead.'});
   });
   try{var c=localStorage.getItem('academy-city');if(c){sel.value=c;if(sel.value){var v=c.split(',');show(+v[0],+v[1],v[2]);}}}catch(e){}
+})();
+</script>
+<script>
+(function(){
+  var sp=document.getElementById('sp'),wide=matchMedia('(min-width:1280px)');
+  document.body.classList.add('has-sp');
+  function close(){sp.classList.remove('open')}
+  document.getElementById('sp-open').addEventListener('click',function(){sp.classList.add('open')});
+  document.getElementById('sp-close').addEventListener('click',close);
+  document.getElementById('sp-done').addEventListener('click',function(){if(!wide.matches)close()});
 })();
 </script>
 </body>
