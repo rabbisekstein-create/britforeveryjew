@@ -136,3 +136,7 @@
 .tk-remind p{color:#D4D9E4;margin:0 0 8px;font-size:.95rem}
 .tk-cal{display:inline-block;margin:0 6px 6px 0;padding:8px 12px;border:1.5px solid #8C98B3;border-radius:999px;color:#F4F1E6;text-decoration:none;font-size:.92rem;font-weight:600}
 .tk-cal:hover{border-color:var(--star)}
+
+.sp-more{margin-top:18px;border-top:1px solid #E8D9AE;padding-top:4px}
+.sp-more summary{font:600 1rem/1.3 var(--sans);color:var(--night);padding:12px 26px 12px 0}
+.sp-more summary::after{top:8px}
