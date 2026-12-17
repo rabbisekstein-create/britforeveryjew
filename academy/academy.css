@@ -131,3 +131,8 @@
   .sp-open,.sp-close{display:none}
   body.has-sp{padding-right:440px}
 }
+
+.tk-remind{background:#22335A;border-radius:12px;padding:12px 14px;margin:0 0 12px}
+.tk-remind p{color:#D4D9E4;margin:0 0 8px;font-size:.95rem}
+.tk-cal{display:inline-block;margin:0 6px 6px 0;padding:8px 12px;border:1.5px solid #8C98B3;border-radius:999px;color:#F4F1E6;text-decoration:none;font-size:.92rem;font-weight:600}
+.tk-cal:hover{border-color:var(--star)}
